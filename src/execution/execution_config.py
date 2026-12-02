@@ -25,6 +25,7 @@ VALID_TASK_TYPES = {
     "disease_indication",
     "flower_pollination",
     "ffb_ripeness",
+    "palm_parts_detection",
 }
 VALID_OUTPUT_TYPES = {"classification", "object_detection", "segmentation"}
 VALID_FRAMEWORKS = {"mock", "onnx", "pytorch", "tflite"}

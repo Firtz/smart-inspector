@@ -13,6 +13,7 @@ from src.inference.inference_engine import (
     ModelLoadError,
     RealModelEngineAdapter,
 )
+from src.inference.yolo_onnx_engine import YoloOnnxInferenceEngine
 
 logger = logging.getLogger(__name__)
 
@@ -35,6 +36,9 @@ class ModelLoader:
                     "masih memiliki framework='mock' (placeholder). Ubah framework dan weights_path di models.yaml."
                 )
             return MockInferenceEngine(config=model_config, project_root=self.project_root)
+
+        if model_config.framework.lower() == "onnx" and model_config.output_type == "object_detection":
+            return YoloOnnxInferenceEngine(config=model_config, project_root=self.project_root)
 
         return RealModelEngineAdapter(config=model_config, project_root=self.project_root)
 

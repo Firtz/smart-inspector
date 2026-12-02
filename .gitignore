@@ -34,11 +34,17 @@ models/**/*.mnn
 
 # Datasets and captured runtime media
 data/
+datasets/
+models/train/datasets/
+models/train/runs/
+runs/
 outputs/
 logs/*.log
 *.mp4
 *.avi
 *.mov
+*.pt
+*.onnx
 
 # ROS 2 build / install / log artifacts (if colcon is run in workspace)
 build/

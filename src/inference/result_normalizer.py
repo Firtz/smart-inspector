@@ -49,6 +49,7 @@ INFERENCE_RESULT_JSON_SCHEMA: Dict[str, Any] = {
                 "disease_indication",
                 "flower_pollination",
                 "ffb_ripeness",
+                "palm_parts_detection",
             ],
         },
         "output_type": {

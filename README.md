@@ -1,6 +1,6 @@
 # Low-Cost Multi-Task Smart Inspector System
 
-Fondasi perangkat lunak **Minggu 1 & Minggu 2** untuk proyek Capstone **Low-Cost Multi-Task Smart Inspector System** pada **Raspberry Pi 5 (8GB RAM)** menggunakan **Python** dan **ROS 2**.
+Fondasi perangkat lunak untuk proyek Capstone **Low-Cost Multi-Task Smart Inspector System** pada **Raspberry Pi 5 (8GB RAM)** menggunakan **Python** dan **ROS 2**.
 
 Sistem ini dirancang untuk mengeksekusi **5 tugas deteksi AI kelapa sawit** (secara sekuensial maupun paralel), mempublikasikan hasil inferensi ke jaringan lokal **ROS 2 (DDS)**, dan menyediakan **API HTTP lokal** bagi tim Dashboard terpisah di lingkungan perkebunan kelapa sawit tanpa koneksi internet.
 
